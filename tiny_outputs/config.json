@@ -1,0 +1,20 @@
+{
+  "data_path": "shakespeare_complete_works.txt",
+  "download_url": "https://www.gutenberg.org/files/100/100-0.txt",
+  "output_dir": "tiny_outputs",
+  "max_tokens": 1000,
+  "max_vocab": 500,
+  "seq_length": 10,
+  "step": 5,
+  "embedding_dim": 16,
+  "hidden_dim": 16,
+  "num_layers": 1,
+  "dropout": 0.3,
+  "batch_size": 32,
+  "epochs": 1,
+  "learning_rate": 0.001,
+  "patience": 3,
+  "generated_words": 20,
+  "temperature": 0.8,
+  "seed": 42
+}
